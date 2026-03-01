@@ -1,0 +1,65 @@
+# ============================================================
+# .gitignore for Visual Studio C++ Console Application
+# ============================================================
+
+
+# ── Visual Studio build output ───────────────────────────────
+# These folders are generated automatically on every build.
+# They are large, machine-specific, and fully reproducible.
+Debug/
+Release/
+x64/
+x86/
+Win32/
+ARM/
+ARM64/
+linear-equations/
+x64/*
+
+# ── Visual Studio project/solution files ─────────────────────
+# .vcxproj and .sln files store your project configuration.
+# KEEP them – without these Visual Studio cannot open the project.
+#
+# What to IGNORE from this group:
+*.vcxproj.user        # personal settings (breakpoints, startup args) – machine-specific
+*.vcxproj.filters     # file grouping in Solution Explorer – optional, safe to ignore
+
+# ── Visual Studio IDE folders ────────────────────────────────
+.vs/                  # hidden VS workspace folder (IntelliSense cache, layout, etc.)
+ipch/                 # IntelliSense pre-compiled header cache
+*.VC.db               # IntelliSense database
+*.VC.opendb
+.vs/*
+
+# ── Compiled output files ────────────────────────────────────
+*.exe                 # compiled executable
+*.obj                 # intermediate object files
+*.lib                 # static library files
+*.dll                 # dynamic library files
+*.pdb                 # debug symbol database
+*.ilk                 # incremental link file
+*.exp                 # export file
+*.idb                 # minimum rebuild info
+
+# ── CMake (if you ever switch build system) ──────────────────
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# ── G++ / Linux build output ────────────────────────────────
+solver                # the compiled binary when built with g++
+*.o                   # object files from g++
+*.out                 # a.out default output
+
+# ── OS-generated files ───────────────────────────────────────
+.DS_Store             # macOS Finder metadata
+Thumbs.db             # Windows thumbnail cache
+desktop.ini           # Windows folder settings
+
+# ── Editor / IDE clutter ─────────────────────────────────────
+*.swp                 # Vim swap files
+*.swo
+*~                    # Emacs backup files
+.vscode/              # VS Code workspace settings (machine-specific)
